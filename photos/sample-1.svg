@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b64"/><stop offset="1" stop-color="#f8cdda"/></linearGradient></defs>
+<rect width="1600" height="1200" fill="url(#s)"/>
+<circle cx="1150" cy="420" r="130" fill="#ffe9a8" opacity="0.9"/>
+<path d="M0 860 L300 620 L560 820 L860 540 L1180 830 L1400 680 L1600 800 L1600 1200 L0 1200Z" fill="#000" opacity="0.35"/>
+<path d="M0 960 L380 800 L700 940 L1050 780 L1600 960 L1600 1200 L0 1200Z" fill="#000" opacity="0.55"/>
+<text x="800" y="1120" font-family="Helvetica, Arial" font-size="44" fill="#fff" opacity="0.5" text-anchor="middle">Sample photo 1: replace me</text>
+</svg>
